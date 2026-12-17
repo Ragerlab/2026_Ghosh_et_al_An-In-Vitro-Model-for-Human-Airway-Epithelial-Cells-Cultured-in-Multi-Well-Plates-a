@@ -1,4 +1,4 @@
-# An In Vitro Model for Human Airway Epithelial Cells Preloading with Polyethylene Terephthalate Micronanoplastic Particles
+# An In Vitro Model for Human Airway Epithelial Cells Cultured in Multi-Well Plates and Preloading with Polyethylene Terephthalate Nanoplastic Particles
 
 This code was generated to support the manuscript titled 'An In Vitro Model for Human Airway Epithelial Cells Preloading with Polyethylene Terephthalate Micronanoplastic Particles', soon to be published.
 
